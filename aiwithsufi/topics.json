@@ -131,9 +131,19 @@
   },
   {
    "slug": "ai-shopping-agents",
-   "title": "AI shopping agents",
-   "status": "todo",
-   "angle": "agents that compare and buy for you; how stores are opening up to agents"
+   "title": "Cyber Monday: can an AI agent shop for you?",
+   "status": "planned",
+   "angle": "Search->assistant->agent that checks out; how it works (find, compare, cart, approve, pay with one-time token); the protocols that let stores talk to agents (Google UCP co-developed with Shopify, Etsy, Wayfair, Target, Walmart; AP2 signed mandates; OpenAI/Stripe ACP shared payment tokens); reality check (only 23% trust AI with payments, 52% ok for cheap items vs 15% big-ticket, Visa test 57% match); safe-use checklist. Dropped: Stripe Black Friday record figures (primary not reachable).",
+   "date": "2026-11-30",
+   "format": "post",
+   "style": "comic",
+   "sources": [
+    "https://blog.google/products/ads-commerce/agentic-commerce-ai-tools-protocol-retailers-platforms/",
+    "https://fortune.com/2026/11/27/black-friday-ai-agentic-shopping-consumer-trust/",
+    "https://www.ibm.com/think/news/black-friday-ai-agents-online-shopping",
+    "https://officechai.com/ai/2026-is-the-first-black-friday-where-agentic-ai-is-playing-a-big-role-shopify-president/",
+    "https://www.digitalapplied.com/blog/agentic-commerce-standards-ucp-acp-ap2-2026-merchant-guide"
+   ]
   },
   {
    "slug": "mcp",
