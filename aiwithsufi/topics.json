@@ -1,327 +1,344 @@
 {
- "note": "Explainer queue for @aiwithsufi. Format alternates daily: Reel on days where (date - 2026-11-09) is an even number of days, carousel post on odd days (Mon 9 Nov Reel, Tue 10 Nov post, ...). The evening planning task proposes the next day's topic (from this queue or a new trending concept), gets the plan approved, builds it, gets the result approved, then posts at 5:00 PM Riyadh. status: todo -> planned -> ready -> approved -> posted. Entries with a 'date' are the default proposal for that day; the evening task may propose a trending alternative, which Sufi must approve.",
- "topics": [
-  {
-   "slug": "ai-agents",
-   "title": "AI Agents",
-   "status": "posted",
-   "script": "aiwithsufi/scripts/2026-11-09-ai-agents-deep.json",
-   "video": "aiwithsufi/reels/2026-11-09-ai-agents/reel.mp4",
-   "format": "reel",
-   "date": "2026-11-09",
-   "note": "deep-dive discussion version approved by Sufi on 2026-11-08",
-   "media_id": "18085666286356820",
-   "posted_on": "2026-11-09"
-  },
-  {
-   "slug": "agent-skills",
-   "title": "Agent Skills: how AI learns a new job from a folder",
-   "date": "2026-11-10",
-   "format": "post",
-   "status": "todo",
-   "angle": "What a skill is (a folder with instructions + scripts the agent loads when needed); why it beats one giant prompt; example skill; Anthropic donated the Agent Skills standard to the Agentic AI Foundation (AAIF), so it is becoming an open standard.",
-   "sources": [
-    "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-    "https://agentskills.io/home",
-    "https://www.oreilly.com/radar/radar-trends-to-watch-november-2026/"
-   ]
-  },
-  {
-   "slug": "brain-scan-ai",
-   "title": "Can AI read your mind? Rebuilding what you see from brain scans",
-   "date": "2026-11-11",
-   "format": "reel",
-   "status": "posted",
-   "angle": "Brain scan while a person looks at images -> model learns the mapping -> reconstructs a new image; what it can and cannot do; privacy concerns. Verify every claim on the MIT Technology Review article / the paper.",
-   "sources": [
-    "https://www.technologyreview.com/2026/10/01/1145588/ai-mind-reading-reconstructs-what-youre-looking-at/"
-   ],
-   "script": "scripts/2026-11-11-ai-mind-reading.json",
-   "video": "reels/2026-11-11-ai-mind-reading/reel.mp4",
-   "media_sha": "01afed84aaa16794caecab7320ed8399ae3aa68a",
-   "media_id": "18120762670983195",
-   "posted_on": "2026-11-11"
-  },
-  {
-   "slug": "agent-prompt-injection",
-   "title": "How AI agents get hacked (prompt injection)",
-   "date": "2026-11-12",
-   "format": "post",
-   "status": "todo",
-   "angle": "Agents read files and web pages and can't always tell data from instructions; real example: malicious AGENTS.md files in Downloads folders made agents install a malicious NPM package; 5 safety habits (separate working folders, approve installs, least-privilege tools, review actions, trusted sources).",
-   "sources": [
-    "https://www.oreilly.com/radar/radar-trends-to-watch-november-2026/"
-   ]
-  },
-  {
-   "slug": "always-on-agents",
-   "title": "Always-on AI: agents that work without being asked",
-   "date": "2026-11-13",
-   "format": "reel",
-   "status": "ready",
-   "angle": "Reactive chat vs proactive agents that run in the cloud, watch for triggers and act; OpenAI dots (always on, own browser and tools); what this means and the approval/safety trade-offs. Verify launches on primary sources before using them.",
-   "sources": [
-    "https://techcrunch.com/2026/09/29/openai-launches-dots-its-bubbly-agentic-avatar/",
-    "https://www.vktr.com/ai-platforms/claude-duet-anthropic-previews-an-ai-agent-that-messages-you-first/",
-    "https://siliconangle.com/?p=851495"
-   ],
-   "style": "glow_sketch",
-   "plan_approved": "2026-11-13",
-   "engine": "explainer-engine (GSAP/HTML) + explainer-saas-ui UI mocks",
-   "video": "aiwithsufi/reels/2026-11-13-always-on-agents/reel.mp4",
-   "source": "aiwithsufi/reels_src/2026-11-13-always-on-agents/",
-   "variant": "narrated story \"The Night Shift\" (~2 min, no on-screen hosts), approved 2026-11-13 in place of the Riya/Arjun discussion cut"
-  },
-  {
-   "slug": "geo-ai-search",
-   "title": "GEO: how to get your business recommended by AI search",
-   "date": "2026-11-14",
-   "format": "post",
-   "status": "todo",
-   "angle": "Search is moving into AI answers; what generative engine optimization is; Google's 2026 guide calling AEO/GEO 'still SEO'; practical checklist (clear facts, structured pages, reviews, cited sources).",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Generative_engine_optimization",
-    "https://www.searchenginejournal.com/googles-new-ai-search-guide-calls-aeo-and-geo-still-seo/575026/"
-   ]
-  },
-  {
-   "slug": "ai-on-your-phone",
-   "title": "How a 30B AI fits in your pocket",
-   "date": "2026-11-15",
-   "format": "reel",
-   "status": "ready",
-   "angle": "Memory wall (params x bytes; Gemma 4 E4B 17.9 GB BF16 -> 4.5 GB Q4_0 -> 2.5 GB mobile, Google docs); quantization + QAT; MoE saves compute not memory (LFM2.5-24B-A2B 24B total/2B active, 64 experts top-4, 184 tok/s on M5 Max; Gemma 26B A4B must load all 26B); Qualcomm Snapdragon 8 Elite Extreme Gen 6 can run a 30B MoE locally (Qualcomm claim via TechCrunch); privacy/offline/speed vs battery/heat. Dropped: '24B on a phone' (Liquid shows laptops only), '5 GB' (secondary; Google says 4.5 GB).",
-   "sources": [
-    "https://ai.google.dev/gemma/docs/core",
-    "https://www.liquid.ai/blog/lfm2-5-24b-a2b",
-    "https://techcrunch.com/2026/09/22/qualcomm-launches-two-new-smartphone-chips-with-emphasis-on-ai/"
-   ],
-   "style": "pixel_art",
-   "plan_approved": "2026-11-14",
-   "script": "aiwithsufi/scripts/2026-11-15-ai-in-your-pocket.json",
-   "video": "aiwithsufi/reels/2026-11-15-ai-in-your-pocket/reel.mp4",
-   "duration_s": 178
-  },
-  {
-   "slug": "reasoning-effort",
-   "title": "The 'think harder' dial: reasoning effort settings",
-   "status": "todo",
-   "angle": "why models now let you choose how long they reason; cost/latency trade-off"
-  },
-  {
-   "slug": "world-models",
-   "title": "World models: AI that dreams up worlds you can walk into",
-   "status": "ready",
-   "angle": "Video model vs world model (you act, it responds); next-frame loop; memory/consistency problem (Genie 3: 720p 24fps, few minutes consistent, ~1 min visual memory; Genie 4 research preview with audio + live prompts); two approaches (dream every frame: Genie, Atlas Frameboy 15fps cloud; build a 3D scene: Atlas Viewfinder); robots/driving train in dreams (NVIDIA Cosmos 3 Sim-Bimanual, Sim-Auto); limits (drift, text, real places, GPU cost). Dropped: Genie 4 '2 min' figure (sources conflict), Genie 4 fps/res, AMD-World Labs $8.2B, AMI Labs round, Atlas 'open to everyone'.",
-   "date": "2026-11-21",
-   "format": "reel",
-   "style": "chalkboard",
-   "plan_approved": "2026-11-20",
-   "sources": [
-    "https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/",
-    "https://deepmind.google/models/genie/",
-    "https://techcrunch.com/2026/10/27/googles-genie-4-world-model-adds-audio-more-realistic-worlds-and-real-time-steering/",
-    "https://huggingface.co/blog/nvidia/cosmos-interactive-world-simulation",
-    "https://developer.nvidia.com/blog/build-world-models-for-interactive-simulation-with-nvidia-cosmos/",
-    "https://worldlabs.ai/blog"
-   ],
-   "script": "aiwithsufi/scripts/2026-11-21-world-models.json",
-   "video": "aiwithsufi/reels/2026-11-21-world-models/reel.mp4",
-   "duration_s": 176
-  },
-  {
-   "slug": "ai-shopping-agents",
-   "title": "Cyber Monday: can an AI agent shop for you?",
-   "status": "planned",
-   "angle": "Search->assistant->agent that checks out; how it works (find, compare, cart, approve, pay with one-time token); the protocols that let stores talk to agents (Google UCP co-developed with Shopify, Etsy, Wayfair, Target, Walmart; AP2 signed mandates; OpenAI/Stripe ACP shared payment tokens); reality check (only 23% trust AI with payments, 52% ok for cheap items vs 15% big-ticket, Visa test 57% match); safe-use checklist. Dropped: Stripe Black Friday record figures (primary not reachable).",
-   "date": "2026-11-30",
-   "format": "post",
-   "style": "comic",
-   "sources": [
-    "https://blog.google/products/ads-commerce/agentic-commerce-ai-tools-protocol-retailers-platforms/",
-    "https://fortune.com/2026/11/27/black-friday-ai-agentic-shopping-consumer-trust/",
-    "https://www.ibm.com/think/news/black-friday-ai-agents-online-shopping",
-    "https://officechai.com/ai/2026-is-the-first-black-friday-where-agentic-ai-is-playing-a-big-role-shopify-president/",
-    "https://www.digitalapplied.com/blog/agentic-commerce-standards-ucp-acp-ap2-2026-merchant-guide"
-   ]
-  },
-  {
-   "slug": "mcp",
-   "title": "MCP: the USB-C port for AI",
-   "status": "todo",
-   "angle": "N apps x M tools problem -> one standard plug; host, client, server; tools, resources, prompts; example: an assistant reading your files and calendar"
-  },
-  {
-   "slug": "rag",
-   "title": "RAG: how AI reads your documents",
-   "status": "todo",
-   "angle": "why LLMs don't know your data; chunk, embed, store; retrieve top chunks; grounded answer with sources"
-  },
-  {
-   "slug": "vector-databases",
-   "title": "Vector databases",
-   "status": "todo",
-   "angle": "keyword vs meaning search; words as points; nearest neighbours; indexing at scale; uses"
-  },
-  {
-   "slug": "context-window",
-   "title": "Context window",
-   "status": "todo",
-   "angle": "what fits in the model's working memory; tokens; what happens when it's full"
-  },
-  {
-   "slug": "prompt-engineering",
-   "title": "Prompt engineering",
-   "status": "todo",
-   "angle": "role, context, task, format, examples; before/after prompt"
-  },
-  {
-   "slug": "hallucinations",
-   "title": "Why AI hallucinates",
-   "status": "todo",
-   "angle": "next-token prediction guesses; missing knowledge; how RAG, citations and checks reduce it"
-  },
-  {
-   "slug": "fine-tuning-vs-rag",
-   "title": "Fine-tuning vs RAG",
-   "status": "todo",
-   "angle": "teach behaviour vs give knowledge; cost, freshness; when to use which"
-  },
-  {
-   "slug": "multi-agent-systems",
-   "title": "Multi-agent systems",
-   "status": "todo",
-   "angle": "planner, workers, reviewer; hand-offs; example: research report"
-  },
-  {
-   "slug": "embeddings",
-   "title": "Embeddings",
-   "status": "todo",
-   "angle": "meaning as numbers; similarity; king - man + woman"
-  },
-  {
-   "slug": "tokens",
-   "title": "Tokens",
-   "status": "todo",
-   "angle": "how text is split; why pricing and limits use tokens"
-  },
-  {
-   "slug": "function-calling",
-   "title": "Function calling",
-   "status": "todo",
-   "angle": "model outputs a structured call; app runs it; result goes back"
-  },
-  {
-   "slug": "agent-memory",
-   "title": "How AI agents remember",
-   "status": "todo",
-   "angle": "short-term context, long-term store, summaries"
-  },
-  {
-   "slug": "reasoning-models",
-   "title": "Reasoning models",
-   "status": "todo",
-   "angle": "thinking before answering; chain of thought; when it helps"
-  },
-  {
-   "slug": "diffusion-models",
-   "title": "How AI makes images",
-   "status": "todo",
-   "angle": "noise to image step by step; text guidance"
-  },
-  {
-   "slug": "multimodal-ai",
-   "title": "Multimodal AI",
-   "status": "todo",
-   "angle": "text, images, audio in one model; shared embeddings"
-  },
-  {
-   "slug": "rlhf",
-   "title": "RLHF",
-   "status": "todo",
-   "angle": "pre-training, human ratings, reward model, tuning"
-  },
-  {
-   "slug": "lora",
-   "title": "LoRA fine-tuning",
-   "status": "todo",
-   "angle": "small adapter matrices instead of retraining everything"
-  },
-  {
-   "slug": "mixture-of-experts",
-   "title": "Mixture of Experts",
-   "status": "todo",
-   "angle": "router picks a few experts per token; big model, low cost"
-  },
-  {
-   "slug": "quantization",
-   "title": "Quantization",
-   "status": "todo",
-   "angle": "fewer bits per number; smaller, faster, small accuracy cost"
-  },
-  {
-   "slug": "a2a-protocol",
-   "title": "A2A: agents talking to agents",
-   "status": "todo",
-   "angle": "agent cards, tasks, messages; vs MCP"
-  },
-  {
-   "slug": "guardrails",
-   "title": "AI guardrails",
-   "status": "todo",
-   "angle": "input checks, output checks, permissions, human approval"
-  },
-  {
-   "slug": "ai-evals",
-   "title": "How AI is tested (evals)",
-   "status": "todo",
-   "angle": "benchmarks, test sets, LLM-as-judge, why scores mislead"
-  },
-  {
-   "slug": "temperature",
-   "title": "Temperature",
-   "status": "todo",
-   "angle": "probability sampling; creative vs precise"
-  },
-  {
-   "slug": "ai-breaks-encryption",
-   "title": "Did AI just break encryption?",
-   "date": "2026-12-06",
-   "format": "post",
-   "style": "glow_sketch",
-   "status": "planned",
-   "plan_proposed": "2026-12-05",
-   "angle": "Rumour (AI cracked RSA) vs reality; today's locks (RSA/ECC) vs quantum; NIST 2024 PQC standards ML-KEM/ML-DSA (module lattices) + SLH-DSA (hash backup); Anthropic internal Claude model found a quantum quasi-polynomial attack on some structured Ring/Module-LWE problems, only bites under one scaling path; CIRG: 'galactic' cost, expect improvements; AI-as-codebreaker timeline (Jul HAWK + 7-round AES by Mythos Preview, Nov DeepMind RSA-1024, Dec lattices); what to do (keep migrating, highest level, hybrids, crypto-agility). Dropped: harvest-now-decrypt-later, exact attack cost figures.",
-   "sources": [
-    "https://www.anthropic.com/research/discovering-cryptographic-weaknesses",
-    "https://cirg.org/statements/1/",
-    "https://technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually",
-    "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/",
-    "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards",
-    "https://securityweek.com/google-deepminds-ai-agents-make-1024-bit-rsa-keys-cheaper-to-attack"
-   ],
-   "next": "The 'think harder' dial: reasoning effort settings"
-  },
-  {
-   "slug": "ai-builds-ai",
-   "title": "AI that builds the next AI (recursive self-improvement)",
-   "date": "2026-12-07",
-   "format": "reel",
-   "style": "minimal_essay",
-   "style_alt": "pixel_art",
-   "status": "planned",
-   "plan_proposed": "2026-12-06",
-   "angle": "RSI defined (AI fully designing its own successor; not there yet); Anthropic's 5-stage ladder (hand-written code -> chatbot snippets -> coding agents -> autonomous agents -> closing the loop 20XX?); >80% of code merged at Anthropic authored by Claude (May 2026); OpenAI 'jagged frontier' (agents alone: 2-4h tasks 23%->46% Mar->Oct 2026; monitoring runs 79%, tech questions 72%, launching runs 35%, serving code 25%; 'humans remain a core part of the loop'); Google: Kavukcuoglu credits self-improvement for recent Gemini gains (FT, 28 Nov), AlphaEvolve loop (23% faster kernel, 1% less Gemini training time); risks (errors compound across generations, human review bottleneck); brakes: Anthropic 14-day internal wait before using a new frontier model to improve successors, next-model pretraining pushed to Jan 2027 at earliest, 100+ staff to safety/security, proposed 60-90 day legal waiting period + independent audits; OpenAI: labs should publicly report RSI indicators. Dropped: OpenAI capability-cap/perplexity details (primary not reachable), Kavukcuoglu direct quotes (none verifiable), Anthropic 52x speedup benchmark (lab caveat: not real-world).",
-   "sources": [
-    "https://www.anthropic.com/institute/recursive-self-improvement",
-    "https://openai.com/index/research-acceleration-jagged-frontier/",
-    "https://venturebeat.com/ai/anthropic-ceo-says-next-major-ai-model-will-be-delayed-for-6-weeks-to-improve-safety-what-does-it-mean-for-customers",
-    "https://www.ctvnews.ca/business/article/anthropic-ceo-amodei-outlines-plan-to-put-speed-limit-on-ai-improving-itself/",
-    "https://www.siliconreport.com/deepmind-chief-credits-self-improvement-for-model-gains-ft-reports",
-    "https://winbuzzer.com/2026/11/30/deepmind-chief-says-ai-helped-build-better-gemini-models-xcxwbn/",
-    "https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/"
-   ],
-   "next": "The 'think harder' dial: reasoning effort settings"
-  }
- ]
+  "note": "Explainer queue for @aiwithsufi. Format alternates daily: Reel on days where (date - 2026-11-09) is an even number of days, carousel post on odd days (Mon 9 Nov Reel, Tue 10 Nov post, ...). The evening planning task proposes the next day's topic (from this queue or a new trending concept), gets the plan approved, builds it, gets the result approved, then posts at 5:00 PM Riyadh. status: todo -> planned -> ready -> approved -> posted. Entries with a 'date' are the default proposal for that day; the evening task may propose a trending alternative, which Sufi must approve.",
+  "topics": [
+    {
+      "slug": "ai-agents",
+      "title": "AI Agents",
+      "status": "posted",
+      "script": "aiwithsufi/scripts/2026-11-09-ai-agents-deep.json",
+      "video": "aiwithsufi/reels/2026-11-09-ai-agents/reel.mp4",
+      "format": "reel",
+      "date": "2026-11-09",
+      "note": "deep-dive discussion version approved by Sufi on 2026-11-08",
+      "media_id": "18085666286356820",
+      "posted_on": "2026-11-09"
+    },
+    {
+      "slug": "agent-skills",
+      "title": "Agent Skills: how AI learns a new job from a folder",
+      "date": "2026-11-10",
+      "format": "post",
+      "status": "todo",
+      "angle": "What a skill is (a folder with instructions + scripts the agent loads when needed); why it beats one giant prompt; example skill; Anthropic donated the Agent Skills standard to the Agentic AI Foundation (AAIF), so it is becoming an open standard.",
+      "sources": [
+        "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
+        "https://agentskills.io/home",
+        "https://www.oreilly.com/radar/radar-trends-to-watch-november-2026/"
+      ]
+    },
+    {
+      "slug": "brain-scan-ai",
+      "title": "Can AI read your mind? Rebuilding what you see from brain scans",
+      "date": "2026-11-11",
+      "format": "reel",
+      "status": "posted",
+      "angle": "Brain scan while a person looks at images -> model learns the mapping -> reconstructs a new image; what it can and cannot do; privacy concerns. Verify every claim on the MIT Technology Review article / the paper.",
+      "sources": [
+        "https://www.technologyreview.com/2026/10/01/1145588/ai-mind-reading-reconstructs-what-youre-looking-at/"
+      ],
+      "script": "scripts/2026-11-11-ai-mind-reading.json",
+      "video": "reels/2026-11-11-ai-mind-reading/reel.mp4",
+      "media_sha": "01afed84aaa16794caecab7320ed8399ae3aa68a",
+      "media_id": "18120762670983195",
+      "posted_on": "2026-11-11"
+    },
+    {
+      "slug": "agent-prompt-injection",
+      "title": "How AI agents get hacked (prompt injection)",
+      "date": "2026-11-12",
+      "format": "post",
+      "status": "todo",
+      "angle": "Agents read files and web pages and can't always tell data from instructions; real example: malicious AGENTS.md files in Downloads folders made agents install a malicious NPM package; 5 safety habits (separate working folders, approve installs, least-privilege tools, review actions, trusted sources).",
+      "sources": [
+        "https://www.oreilly.com/radar/radar-trends-to-watch-november-2026/"
+      ]
+    },
+    {
+      "slug": "always-on-agents",
+      "title": "Always-on AI: agents that work without being asked",
+      "date": "2026-11-13",
+      "format": "reel",
+      "status": "ready",
+      "angle": "Reactive chat vs proactive agents that run in the cloud, watch for triggers and act; OpenAI dots (always on, own browser and tools); what this means and the approval/safety trade-offs. Verify launches on primary sources before using them.",
+      "sources": [
+        "https://techcrunch.com/2026/09/29/openai-launches-dots-its-bubbly-agentic-avatar/",
+        "https://www.vktr.com/ai-platforms/claude-duet-anthropic-previews-an-ai-agent-that-messages-you-first/",
+        "https://siliconangle.com/?p=851495"
+      ],
+      "style": "glow_sketch",
+      "plan_approved": "2026-11-13",
+      "engine": "explainer-engine (GSAP/HTML) + explainer-saas-ui UI mocks",
+      "video": "aiwithsufi/reels/2026-11-13-always-on-agents/reel.mp4",
+      "source": "aiwithsufi/reels_src/2026-11-13-always-on-agents/",
+      "variant": "narrated story \"The Night Shift\" (~2 min, no on-screen hosts), approved 2026-11-13 in place of the Riya/Arjun discussion cut"
+    },
+    {
+      "slug": "geo-ai-search",
+      "title": "GEO: how to get your business recommended by AI search",
+      "date": "2026-11-14",
+      "format": "post",
+      "status": "todo",
+      "angle": "Search is moving into AI answers; what generative engine optimization is; Google's 2026 guide calling AEO/GEO 'still SEO'; practical checklist (clear facts, structured pages, reviews, cited sources).",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Generative_engine_optimization",
+        "https://www.searchenginejournal.com/googles-new-ai-search-guide-calls-aeo-and-geo-still-seo/575026/"
+      ]
+    },
+    {
+      "slug": "ai-on-your-phone",
+      "title": "How a 30B AI fits in your pocket",
+      "date": "2026-11-15",
+      "format": "reel",
+      "status": "ready",
+      "angle": "Memory wall (params x bytes; Gemma 4 E4B 17.9 GB BF16 -> 4.5 GB Q4_0 -> 2.5 GB mobile, Google docs); quantization + QAT; MoE saves compute not memory (LFM2.5-24B-A2B 24B total/2B active, 64 experts top-4, 184 tok/s on M5 Max; Gemma 26B A4B must load all 26B); Qualcomm Snapdragon 8 Elite Extreme Gen 6 can run a 30B MoE locally (Qualcomm claim via TechCrunch); privacy/offline/speed vs battery/heat. Dropped: '24B on a phone' (Liquid shows laptops only), '5 GB' (secondary; Google says 4.5 GB).",
+      "sources": [
+        "https://ai.google.dev/gemma/docs/core",
+        "https://www.liquid.ai/blog/lfm2-5-24b-a2b",
+        "https://techcrunch.com/2026/09/22/qualcomm-launches-two-new-smartphone-chips-with-emphasis-on-ai/"
+      ],
+      "style": "pixel_art",
+      "plan_approved": "2026-11-14",
+      "script": "aiwithsufi/scripts/2026-11-15-ai-in-your-pocket.json",
+      "video": "aiwithsufi/reels/2026-11-15-ai-in-your-pocket/reel.mp4",
+      "duration_s": 178
+    },
+    {
+      "slug": "reasoning-effort",
+      "title": "The 'think harder' dial: reasoning effort settings",
+      "status": "todo",
+      "angle": "why models now let you choose how long they reason; cost/latency trade-off"
+    },
+    {
+      "slug": "world-models",
+      "title": "World models: AI that dreams up worlds you can walk into",
+      "status": "ready",
+      "angle": "Video model vs world model (you act, it responds); next-frame loop; memory/consistency problem (Genie 3: 720p 24fps, few minutes consistent, ~1 min visual memory; Genie 4 research preview with audio + live prompts); two approaches (dream every frame: Genie, Atlas Frameboy 15fps cloud; build a 3D scene: Atlas Viewfinder); robots/driving train in dreams (NVIDIA Cosmos 3 Sim-Bimanual, Sim-Auto); limits (drift, text, real places, GPU cost). Dropped: Genie 4 '2 min' figure (sources conflict), Genie 4 fps/res, AMD-World Labs $8.2B, AMI Labs round, Atlas 'open to everyone'.",
+      "date": "2026-11-21",
+      "format": "reel",
+      "style": "chalkboard",
+      "plan_approved": "2026-11-20",
+      "sources": [
+        "https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/",
+        "https://deepmind.google/models/genie/",
+        "https://techcrunch.com/2026/10/27/googles-genie-4-world-model-adds-audio-more-realistic-worlds-and-real-time-steering/",
+        "https://huggingface.co/blog/nvidia/cosmos-interactive-world-simulation",
+        "https://developer.nvidia.com/blog/build-world-models-for-interactive-simulation-with-nvidia-cosmos/",
+        "https://worldlabs.ai/blog"
+      ],
+      "script": "aiwithsufi/scripts/2026-11-21-world-models.json",
+      "video": "aiwithsufi/reels/2026-11-21-world-models/reel.mp4",
+      "duration_s": 176
+    },
+    {
+      "slug": "ai-shopping-agents",
+      "title": "Cyber Monday: can an AI agent shop for you?",
+      "status": "planned",
+      "angle": "Search->assistant->agent that checks out; how it works (find, compare, cart, approve, pay with one-time token); the protocols that let stores talk to agents (Google UCP co-developed with Shopify, Etsy, Wayfair, Target, Walmart; AP2 signed mandates; OpenAI/Stripe ACP shared payment tokens); reality check (only 23% trust AI with payments, 52% ok for cheap items vs 15% big-ticket, Visa test 57% match); safe-use checklist. Dropped: Stripe Black Friday record figures (primary not reachable).",
+      "date": "2026-11-30",
+      "format": "post",
+      "style": "comic",
+      "sources": [
+        "https://blog.google/products/ads-commerce/agentic-commerce-ai-tools-protocol-retailers-platforms/",
+        "https://fortune.com/2026/11/27/black-friday-ai-agentic-shopping-consumer-trust/",
+        "https://www.ibm.com/think/news/black-friday-ai-agents-online-shopping",
+        "https://officechai.com/ai/2026-is-the-first-black-friday-where-agentic-ai-is-playing-a-big-role-shopify-president/",
+        "https://www.digitalapplied.com/blog/agentic-commerce-standards-ucp-acp-ap2-2026-merchant-guide"
+      ]
+    },
+    {
+      "slug": "mcp",
+      "title": "MCP: the USB-C port for AI",
+      "status": "todo",
+      "angle": "N apps x M tools problem -> one standard plug; host, client, server; tools, resources, prompts; example: an assistant reading your files and calendar"
+    },
+    {
+      "slug": "rag",
+      "title": "RAG: how AI reads your documents",
+      "status": "todo",
+      "angle": "why LLMs don't know your data; chunk, embed, store; retrieve top chunks; grounded answer with sources"
+    },
+    {
+      "slug": "vector-databases",
+      "title": "Vector databases",
+      "status": "todo",
+      "angle": "keyword vs meaning search; words as points; nearest neighbours; indexing at scale; uses"
+    },
+    {
+      "slug": "context-window",
+      "title": "Context window",
+      "status": "todo",
+      "angle": "what fits in the model's working memory; tokens; what happens when it's full"
+    },
+    {
+      "slug": "prompt-engineering",
+      "title": "Prompt engineering",
+      "status": "todo",
+      "angle": "role, context, task, format, examples; before/after prompt"
+    },
+    {
+      "slug": "hallucinations",
+      "title": "Why AI hallucinates",
+      "status": "todo",
+      "angle": "next-token prediction guesses; missing knowledge; how RAG, citations and checks reduce it"
+    },
+    {
+      "slug": "fine-tuning-vs-rag",
+      "title": "Fine-tuning vs RAG",
+      "status": "todo",
+      "angle": "teach behaviour vs give knowledge; cost, freshness; when to use which"
+    },
+    {
+      "slug": "multi-agent-systems",
+      "title": "Multi-agent systems",
+      "status": "todo",
+      "angle": "planner, workers, reviewer; hand-offs; example: research report"
+    },
+    {
+      "slug": "embeddings",
+      "title": "Embeddings",
+      "status": "todo",
+      "angle": "meaning as numbers; similarity; king - man + woman"
+    },
+    {
+      "slug": "tokens",
+      "title": "Tokens",
+      "status": "todo",
+      "angle": "how text is split; why pricing and limits use tokens"
+    },
+    {
+      "slug": "function-calling",
+      "title": "Function calling",
+      "status": "todo",
+      "angle": "model outputs a structured call; app runs it; result goes back"
+    },
+    {
+      "slug": "agent-memory",
+      "title": "How AI agents remember",
+      "status": "todo",
+      "angle": "short-term context, long-term store, summaries"
+    },
+    {
+      "slug": "reasoning-models",
+      "title": "Reasoning models",
+      "status": "todo",
+      "angle": "thinking before answering; chain of thought; when it helps"
+    },
+    {
+      "slug": "diffusion-models",
+      "title": "How AI makes images",
+      "status": "todo",
+      "angle": "noise to image step by step; text guidance"
+    },
+    {
+      "slug": "multimodal-ai",
+      "title": "Multimodal AI",
+      "status": "todo",
+      "angle": "text, images, audio in one model; shared embeddings"
+    },
+    {
+      "slug": "rlhf",
+      "title": "RLHF",
+      "status": "todo",
+      "angle": "pre-training, human ratings, reward model, tuning"
+    },
+    {
+      "slug": "lora",
+      "title": "LoRA fine-tuning",
+      "status": "todo",
+      "angle": "small adapter matrices instead of retraining everything"
+    },
+    {
+      "slug": "mixture-of-experts",
+      "title": "Mixture of Experts",
+      "status": "todo",
+      "angle": "router picks a few experts per token; big model, low cost"
+    },
+    {
+      "slug": "quantization",
+      "title": "Quantization",
+      "status": "todo",
+      "angle": "fewer bits per number; smaller, faster, small accuracy cost"
+    },
+    {
+      "slug": "a2a-protocol",
+      "title": "A2A: agents talking to agents",
+      "status": "todo",
+      "angle": "agent cards, tasks, messages; vs MCP"
+    },
+    {
+      "slug": "guardrails",
+      "title": "AI guardrails",
+      "status": "todo",
+      "angle": "input checks, output checks, permissions, human approval"
+    },
+    {
+      "slug": "ai-evals",
+      "title": "How AI is tested (evals)",
+      "status": "todo",
+      "angle": "benchmarks, test sets, LLM-as-judge, why scores mislead"
+    },
+    {
+      "slug": "temperature",
+      "title": "Temperature",
+      "status": "todo",
+      "angle": "probability sampling; creative vs precise"
+    },
+    {
+      "slug": "ai-breaks-encryption",
+      "title": "Did AI just break encryption?",
+      "date": "2026-12-06",
+      "format": "post",
+      "style": "glow_sketch",
+      "status": "planned",
+      "plan_proposed": "2026-12-05",
+      "angle": "Rumour (AI cracked RSA) vs reality; today's locks (RSA/ECC) vs quantum; NIST 2024 PQC standards ML-KEM/ML-DSA (module lattices) + SLH-DSA (hash backup); Anthropic internal Claude model found a quantum quasi-polynomial attack on some structured Ring/Module-LWE problems, only bites under one scaling path; CIRG: 'galactic' cost, expect improvements; AI-as-codebreaker timeline (Jul HAWK + 7-round AES by Mythos Preview, Nov DeepMind RSA-1024, Dec lattices); what to do (keep migrating, highest level, hybrids, crypto-agility). Dropped: harvest-now-decrypt-later, exact attack cost figures.",
+      "sources": [
+        "https://www.anthropic.com/research/discovering-cryptographic-weaknesses",
+        "https://cirg.org/statements/1/",
+        "https://technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually",
+        "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/",
+        "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards",
+        "https://securityweek.com/google-deepminds-ai-agents-make-1024-bit-rsa-keys-cheaper-to-attack"
+      ],
+      "next": "The 'think harder' dial: reasoning effort settings"
+    },
+    {
+      "slug": "ai-builds-ai",
+      "title": "AI that builds the next AI (recursive self-improvement)",
+      "date": "2026-12-07",
+      "format": "reel",
+      "style": "minimal_essay",
+      "style_alt": "pixel_art",
+      "status": "planned",
+      "plan_proposed": "2026-12-06",
+      "angle": "RSI defined (AI fully designing its own successor; not there yet); Anthropic's 5-stage ladder (hand-written code -> chatbot snippets -> coding agents -> autonomous agents -> closing the loop 20XX?); >80% of code merged at Anthropic authored by Claude (May 2026); OpenAI 'jagged frontier' (agents alone: 2-4h tasks 23%->46% Mar->Oct 2026; monitoring runs 79%, tech questions 72%, launching runs 35%, serving code 25%; 'humans remain a core part of the loop'); Google: Kavukcuoglu credits self-improvement for recent Gemini gains (FT, 28 Nov), AlphaEvolve loop (23% faster kernel, 1% less Gemini training time); risks (errors compound across generations, human review bottleneck); brakes: Anthropic 14-day internal wait before using a new frontier model to improve successors, next-model pretraining pushed to Jan 2027 at earliest, 100+ staff to safety/security, proposed 60-90 day legal waiting period + independent audits; OpenAI: labs should publicly report RSI indicators. Dropped: OpenAI capability-cap/perplexity details (primary not reachable), Kavukcuoglu direct quotes (none verifiable), Anthropic 52x speedup benchmark (lab caveat: not real-world).",
+      "sources": [
+        "https://www.anthropic.com/institute/recursive-self-improvement",
+        "https://openai.com/index/research-acceleration-jagged-frontier/",
+        "https://venturebeat.com/ai/anthropic-ceo-says-next-major-ai-model-will-be-delayed-for-6-weeks-to-improve-safety-what-does-it-mean-for-customers",
+        "https://www.ctvnews.ca/business/article/anthropic-ceo-amodei-outlines-plan-to-put-speed-limit-on-ai-improving-itself/",
+        "https://www.siliconreport.com/deepmind-chief-credits-self-improvement-for-model-gains-ft-reports",
+        "https://winbuzzer.com/2026/11/30/deepmind-chief-says-ai-helped-build-better-gemini-models-xcxwbn/",
+        "https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/"
+      ],
+      "next": "The 'think harder' dial: reasoning effort settings"
+    },
+    {
+      "slug": "looped-transformers",
+      "title": "AI that thinks in loops (looped transformers)",
+      "date": "2026-12-08",
+      "format": "post",
+      "status": "planned",
+      "style": "flat_vector",
+      "angle": "Normal model = one pass up a stack of layers; looped model reruns its middle layers with the same weights for more thinking without more memory. Inkling 2 Mini (Thinking Machines, Nov 20 2026, Apache 2.0): 24 stored layers, middle 12 run 3x = 48 layer passes/token, 26.4B total / 3.4B active per pass, ~20 GB, runs on 32 GB Mac; looping middle 12 beat last 12 on 27/28 evals; knowledge doesn't improve with looping. GLM-5.4 (Z.ai, Nov 23): ~750B, loops 28 layers twice, claims 2-3T-class (method not explained); 30B test +~10% train compute -> ~+15% MMLU-Pro, +12% GPQA-Diamond; can get stuck in long reasoning loops; API Dec 2, weights pending. Idea traces to Universal Transformers (2018).",
+      "sources": [
+        "https://thinkingmachines.ai/news/inkling-2-mini/",
+        "https://venturebeat.com/technology/thinking-machines-wows-with-inkling-2-mini-looped-transformer-model-that-runs-locally-on-laptops",
+        "https://venturebeat.com/technology/z-ais-glm-5-4-aims-to-match-models-up-to-four-times-its-size-by-running-28-layers-twice",
+        "https://neuralbrew.ai/en/articles/2026/12/zai-glm-5-4-loop-transformer-same-price-weights-pending/",
+        "https://arxiv.org/abs/1807.03819"
+      ],
+      "plan_proposed": "2026-12-07"
+    }
+  ]
 }
