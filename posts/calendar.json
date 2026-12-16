@@ -138,6 +138,20 @@
       "caption": "Your whole server setup, on one screen 🗺️\n\n✅ Domains, apps, servers and databases, all connected\n✅ Click any box to open it\n✅ Every deploy step by step, health check first\n✅ Create and deploy in one go\n\nSave this for the next time someone asks what runs where 👀\n\nStart free, no card needed 👉 link in bio\n\n#devops #selfhosted #sysadmin #webdev #server #deployment #developer #vps #infrastructure #buildinpublic",
       "status": "approved",
       "note": "Approved by owner on 2026-12-16."
+    },
+    {
+      "date": "2026-12-17",
+      "slug": "2026-12-17-founder-story",
+      "format": "carousel",
+      "images": [
+        "https://raw.githubusercontent.com/Sufi1512/yourpanel-social/main/posts/2026-12-17-founder-story/slide1.jpg",
+        "https://raw.githubusercontent.com/Sufi1512/yourpanel-social/main/posts/2026-12-17-founder-story/slide2.jpg",
+        "https://raw.githubusercontent.com/Sufi1512/yourpanel-social/main/posts/2026-12-17-founder-story/slide3.jpg",
+        "https://raw.githubusercontent.com/Sufi1512/yourpanel-social/main/posts/2026-12-17-founder-story/slide4.jpg"
+      ],
+      "caption": "POV: you close your 12th SSH tab 😮‍💨\n\nI built YourPanel so I'd never need them again:\n\n✅ Deploy your apps\n✅ Run the server itself\n✅ Watch every server from one dashboard\n✅ One panel instead of three tools\n\nStart free, no card needed 👉 link in bio\n\n#devops #linux #selfhosted #sysadmin #webdev #server #deployment #developer #vps #buildinpublic #founder",
+      "status": "approved",
+      "note": "Approved by owner on 2026-12-16."
     }
   ]
 }
