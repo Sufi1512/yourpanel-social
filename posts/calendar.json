@@ -123,6 +123,21 @@
       "note": "Approved by owner on 2026-11-19.",
       "media_id": "18659119471005551",
       "permalink": "https://www.instagram.com/p/Df7dzYGgkBr/"
+    },
+    {
+      "date": "2026-12-16",
+      "slug": "2026-12-16-server-map",
+      "format": "carousel",
+      "images": [
+        "https://raw.githubusercontent.com/Sufi1512/yourpanel-social/main/posts/2026-12-16-server-map/slide1.jpg",
+        "https://raw.githubusercontent.com/Sufi1512/yourpanel-social/main/posts/2026-12-16-server-map/slide2.jpg",
+        "https://raw.githubusercontent.com/Sufi1512/yourpanel-social/main/posts/2026-12-16-server-map/slide3.jpg",
+        "https://raw.githubusercontent.com/Sufi1512/yourpanel-social/main/posts/2026-12-16-server-map/slide4.jpg",
+        "https://raw.githubusercontent.com/Sufi1512/yourpanel-social/main/posts/2026-12-16-server-map/slide5.jpg"
+      ],
+      "caption": "Your whole server setup, on one screen 🗺️\n\n✅ Domains, apps, servers and databases, all connected\n✅ Click any box to open it\n✅ Every deploy step by step, health check first\n✅ Create and deploy in one go\n\nSave this for the next time someone asks what runs where 👀\n\nStart free, no card needed 👉 link in bio\n\n#devops #selfhosted #sysadmin #webdev #server #deployment #developer #vps #infrastructure #buildinpublic",
+      "status": "approved",
+      "note": "Approved by owner on 2026-12-16."
     }
   ]
 }
